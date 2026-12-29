@@ -10,7 +10,7 @@ accessKey: YOUR_ACCESS_KEY
 # BrowserStack Reporting
 # ======================
 projectName: BrowserStack Samples
-buildName: browserstack build
+buildName: testng-playwright-browserstack
 buildIdentifier: '#${BUILD_NUMBER}'
 # `framework` lets the SDK send test context (name, status) to BrowserStack.
 framework: testng
