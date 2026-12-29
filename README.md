@@ -5,7 +5,7 @@
 ## Prerequisites
 
 - A BrowserStack account (sign up for a free trial [here](https://www.browserstack.com/users/sign_up))
-- Java 8 or later
+- Java 8 or later (tested on Java 17)
 - Maven 3.6 or later
 
 ## Setup
